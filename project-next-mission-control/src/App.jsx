@@ -59,7 +59,7 @@ const HUL_BRANDS = [
 const MARKETS = ["India"];
 const FORMATS = ["Instagram Post", "Instagram Reel", "Instagram Story", "YouTube Short", "Facebook Post"];
 const OBJECTIVES = ["Brand awareness", "Consideration", "Engagement", "Trial / Conversion", "Purchase intent"];
-const DEFAULT_API_BASE = import.meta.env.VITE_API_BASE || "http://127.0.0.1:8000";
+const DEFAULT_API_BASE = "https://hul-social-sensor-and-creator.onrender.com";
 
 
 const STAGES = [
